@@ -1,0 +1,18 @@
+# CPython x64, Windows 10. Keep the projections on one PyWinRT release.
+bleak==2.1.1
+typing-extensions==4.15.0
+winrt-runtime==3.2.1
+winrt-Windows.Devices.Bluetooth==3.2.1
+winrt-Windows.Devices.Bluetooth.Advertisement==3.2.1
+winrt-Windows.Devices.Bluetooth.GenericAttributeProfile==3.2.1
+winrt-Windows.Devices.Enumeration==3.2.1
+winrt-Windows.Devices.Radios==3.2.1
+winrt-Windows.Foundation==3.2.1
+winrt-Windows.Foundation.Collections==3.2.1
+winrt-Windows.Storage.Streams==3.2.1
+numpy==2.3.5
+
+PySide6-Essentials==6.10.2
+shiboken6==6.10.2
+winrt-Windows.Devices.Geolocation==3.2.1
+tzdata==2026.6

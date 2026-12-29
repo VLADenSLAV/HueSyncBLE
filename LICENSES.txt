@@ -1,0 +1,30 @@
+Hue Sync BLE 1.6.0 is an independent application. No Philips Hue binaries, artwork or APK are included.
+Philips Hue is a trademark of Signify. Device and scene names identify compatible equipment and presets.
+The local catalogue contains numeric lighting parameters and adapted palettes.
+
+Dynamically loaded Qt 6.10.2 (Core, Gui, Widgets, SVG and platform plugins),
+PySide6-Essentials and Shiboken6 6.10.2 are redistributed under GNU LGPL version 3.
+Copyright The Qt Company Ltd. and contributors. See LGPL-3 and GPL-3 alongside this file.
+Unmodified library source, including build instructions and third-party notices:
+https://download.qt.io/archive/qt/6.10/6.10.2/single/
+https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.10.2-src/
+https://code.qt.io/cgit/pyside/pyside-setup.git/?h=v6.10.2
+The compatible dynamic libraries may be replaced under runtime/packages/PySide6
+and runtime/packages/shiboken6 in the extracted program directory. Modification
+for your own use and reverse engineering for debugging these modifications are permitted.
+The Go launcher license is in GO-LICENSE.txt. Embedded CPython, NumPy, Bleak,
+PyWinRT and typing-extensions notices are in runtime/COMPONENTS.txt, runtime/LICENSE*.txt
+and runtime/packages/*.dist-info. The Windows runtime includes Microsoft VC runtime files.
+
+Online services are optional. Open-Meteo weather and geocoding data
+(https://open-meteo.com/) and GeoNames (https://www.geonames.org/) place data,
+including the added local centres, are used with attribution under CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/). Coordinates are rounded for display.
+Sunrise and sunset data by MET Norway (https://api.met.no/weatherapi/sunrise/3.0/),
+CC BY 4.0. Solar times are displayed in the city and Windows time zones.
+Sunrise and sunset times by https://sunrise-sunset.org/ (https://sunrise-sunset.org/api).
+The local calculator remains available without these services.
+
+IANA time zone rules are distributed with tzdata 2026.6. See
+runtime/packages/tzdata-2026.6.dist-info/licenses/ for the Apache 2.0
+license notice and bundled time zone data notices.
